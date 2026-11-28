@@ -22,4 +22,4 @@ jobs:
         org.junit.jupiter:junit-jupiter-engine
         ru.vyarus.github-info*
     secrets:
-      github-token: ${{ secrets.GH_PAT }}
+      github-token: ${{ secrets.GH_PAT_FOR_DEPENDABOT }}
